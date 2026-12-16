@@ -52,7 +52,7 @@ def report(convs, threshold=0.4):
     for c in convs:
         s = signals(c)
         f = score(s)
-        failed = f >= threshold
+        failed = f >= threshold or c.get("feedback") == "down"
         rows.append({"id": c["id"], "topic": c["topic"], "score": round(f, 2), "failed": failed, "signals": s, "feedback": c.get("feedback")})
         t = by_topic.setdefault(c["topic"], [0, 0, 0])
         t[0] += 1

@@ -67,11 +67,11 @@ c2 billing  score 0.60 FAILED   feedback=None  corrections, rephrases, abandoned
 c3 export   score 1.00 FAILED   feedback=None  corrections, frustration, abandoned, handoff
 c4 export   score 0.00 resolved feedback=up  thanked
 c5 export   score 0.42 FAILED   feedback=None  rephrases, abandoned
-c6 billing  score 0.00 resolved feedback=down  
+c6 billing  score 0.00 FAILED   feedback=down  
 
 Per topic (what thumbs alone would tell you vs what actually happened):
-  billing  3 convs  thumbs-down 33%  silent failures 33%
-  export   3 convs  thumbs-down 0%  silent failures 67%
+  billing  3 convs  thumbs-down 33%  all failures found 67%
+  export   3 convs  thumbs-down 0%  all failures found 67%
 ```
 
 ## What's in the repo
