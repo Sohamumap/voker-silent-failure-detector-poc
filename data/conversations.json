@@ -1,0 +1,21 @@
+[
+ {"id": "c1", "topic": "billing", "feedback": null, "turns": [
+   {"role": "user", "text": "How do I change my billing card?"}, {"role": "assistant", "text": "Go to Settings > Billing and click Update card."},
+   {"role": "user", "text": "Thanks, that worked"}]},
+ {"id": "c2", "topic": "billing", "feedback": null, "turns": [
+   {"role": "user", "text": "Why was I charged twice this month?"}, {"role": "assistant", "text": "You can view invoices under Billing."},
+   {"role": "user", "text": "No, I meant why was I charged twice this month"}, {"role": "assistant", "text": "Invoices are listed under Billing > History."}]},
+ {"id": "c3", "topic": "export", "feedback": null, "turns": [
+   {"role": "user", "text": "export my data to csv"}, {"role": "assistant", "text": "Use the Export button on the dashboard."},
+   {"role": "user", "text": "there is no export button on the dashboard??"}, {"role": "assistant", "text": "It should be at the top right."},
+   {"role": "user", "text": "still not there. can I talk to a human"}, {"role": "assistant", "text": "I can help you here."}]},
+ {"id": "c4", "topic": "export", "feedback": "up", "turns": [
+   {"role": "user", "text": "How do I export a report as PDF?"}, {"role": "assistant", "text": "Open the report and choose Download > PDF."},
+   {"role": "user", "text": "Perfect, thanks"}]},
+ {"id": "c5", "topic": "export", "feedback": null, "turns": [
+   {"role": "user", "text": "schedule a weekly export to email"}, {"role": "assistant", "text": "Exports can be downloaded from the dashboard."},
+   {"role": "user", "text": "schedule weekly export to my email"}, {"role": "assistant", "text": "You can download exports from the dashboard."}]},
+ {"id": "c6", "topic": "billing", "feedback": "down", "turns": [
+   {"role": "user", "text": "cancel my plan"}, {"role": "assistant", "text": "I can't cancel plans, please use Settings."},
+   {"role": "user", "text": "ok"}]}
+]
